@@ -1,0 +1,113 @@
+body{
+    background-color:#91afba;
+    margin: 0;
+    
+    text-align: center;
+    font-family:sans-serif;
+}
+
+.atkinson-hyperlegible-bold {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.sectionone{display:inline-block;
+    background-image: url(./images/Screenshot\ 2025-08-03\ at\ 02.24.23.png);background-size: cover;width: 100%;
+    height:700px;position: relative;
+}
+h1{
+    font-size:8rem;
+margin-top: 200px;}
+
+h2{
+    font-size: 3rem;
+    font-weight: 500;
+    
+}
+.imageone{
+    width: 180px;
+    height: 180px;
+    border: 2px solid #4c5b62;
+    border-radius: 50%;
+    margin-top: 200px;
+}
+p{
+    font-size: x-large;
+}
+hr{
+    border: dotted;width: 5%;
+}
+
+
+.gridd{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 2px;
+   
+}
+.sectionfour img{
+    float: left;
+margin-left:30px;
+
+
+}
+.sectionfouty{
+    background-color: #4c5b62;
+    width: 100%;
+    
+}
+
+.sectionfour{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;}
+    
+
+
+button{ 
+    padding: 15px;background-color: green;color: whitesmoke;border: none;border-radius: 8%;
+    
+    
+}
+b{
+    font-size: 30px;
+}
+.sectionfive{
+    background-color: #4c5b62;
+    
+}
+footer{margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    
+}
+a{
+    color: aliceblue;
+}
+
+@media (max-width:600px) {
+h1{
+    font-size: 4rem;
+}
+h2{font-size: 2rem;
+    font-weight: 300;}    
+
+.gridd{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.sectionfour{
+    display: flex;
+    flex-direction: column;
+}
+    
+
+    
+}
+
